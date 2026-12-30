@@ -80,6 +80,10 @@ claude plugin eval ./ --tag trigger
 Issues and pull requests are welcome. Keep a skill's `SKILL.md` under 500 lines with the most important rules
 first, move depth to `references/` and run `scripts/check.sh` before opening a pull request.
 
+## Author
+
+Made by [Pete Dainty](https://heliacon.com/pete-dainty/). Craft is part of [Heliacon](https://heliacon.com/work/craft/).
+
 ## Licence
 
 MIT. See `LICENSE`. The techniques that informed these skills are credited in `ACKNOWLEDGEMENTS.md`.
